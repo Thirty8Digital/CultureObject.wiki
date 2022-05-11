@@ -1,0 +1,1 @@
+CultureObject is a  [Thirty8 Digital](http://thirty8.co.uk/)  project, lovingly crafted by the incredibly talented  [Liam Gladdy](https://gladdy.uk/) .
